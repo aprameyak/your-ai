@@ -60,3 +60,9 @@ To restore, quit YourAI and copy the folder back to the same location.
 To clear your history manually, quit YourAI and delete the JSON files inside
 the `conversations` folder. Deleting the files is permanent, so make a backup
 first if you might want them back.
+
+## Troubleshooting Ollama
+
+- "Connection refused" or no models in the menu: start the server with `ollama serve` and leave it running.
+- "Model not found": pull it first with `ollama pull <model>`.
+- Check that the server is up with `curl http://localhost:11434`. It replies `Ollama is running`.
